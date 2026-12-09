@@ -6,7 +6,7 @@ Since 9.12.2026 every FalbaTech keyboard uses a **nice!nano v2** compatible cont
 
 ## RP2040 (`.uf2`)
 
-Hold BOOT (or double-tap RESET) while plugging in, an RPI-RP2 drive appears, copy the file. Split keyboards: same file on both halves.
+Hold the BOOT button while plugging in the cable, an RPI-RP2 drive appears, copy the file. Split keyboards: same file on both halves.
 
 | Keyboard | Firmware | Manual (EN / PL) |
 |---|---|---|
