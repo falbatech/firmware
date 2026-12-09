@@ -24,7 +24,7 @@ Hold BOOT (or double-tap RESET) while plugging in, an RPI-RP2 drive appears, cop
 
 ## ATmega32u4 / Pro Micro (`.hex`)
 
-Flash with [QMK Toolbox](https://qmk.fm/toolbox): open the file, tick Auto-Flash, short RST to GND twice. Split keyboards: same file on both halves unless left/right files are listed. ErgoDox FT: Teensy 2.0 in the right half only.
+Flash with [QMK Toolbox](https://qmk.fm/toolbox): open the file, tick Auto-Flash, short RST to GND once (some controllers need two quick resets). Split keyboards: same file on both halves unless left/right files are listed. ErgoDox FT: Teensy 2.0 in the right half only.
 
 | Keyboard | Firmware | Manual (EN / PL) |
 |---|---|---|
